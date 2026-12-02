@@ -1,0 +1,12 @@
+{
+  "name": "savage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "thepopebot setup",
+    "reset-auth": "thepopebot reset-auth"
+  },
+  "dependencies": {
+    "thepopebot": "file:../thepopebot"
+  }
+}
